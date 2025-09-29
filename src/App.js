@@ -1,9 +1,14 @@
 import logo from './logo.svg';
 import './App.css';
+import Header from './Components/Header'
+import Footer from './Components/Footer'
+import 'bootstrap/dist/css/bootstrap.css';
+// Put any other imports below so that CSS from your
+// components takes precedence over default styles.
 
 function App() {
   return (
-    <div className="App">
+    <div className="App"><Header/>
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
@@ -18,6 +23,7 @@ function App() {
           Learn React
         </a>
       </header>
+     < Footer/>
     </div>
   );
 }
