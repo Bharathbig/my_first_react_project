@@ -1,5 +1,5 @@
 import React from 'react'
-import Bharath from '../Image/Bharath.jpeg'
+import Bharath from '../Images/Bharath.jpeg'
 
 function Name() {
   return (

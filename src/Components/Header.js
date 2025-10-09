@@ -1,22 +1,24 @@
-import React from 'react'
+// src/Components/Header.js
+import React from 'react';
+import { Link } from 'react-router-dom';
 
 function Header() {
   return (
-    <div>
-       <nav class="navbar navbar-light border-bottom  ">
-    <div class="container">
-      <h1 class=" fw-bold"> My First Portfolio in react</h1>
-      <div class="d-flex gap-3">
-        <a class="nav-link px-0" href="#about">About</a>
-        <a class="nav-link px-0" href="#skills">Skills</a>
-        <a class="nav-link px-0" href="#grades">Grades</a>
-        <a class="nav-link px-0" href="#journey">Journey</a>
+    <nav className="navbar navbar-expand-lg navbar-dark bg-dark p-3 text-white">
+      <div className="container">
+        <h1 className="fw-bold">My First Portfolio in React</h1>
+        <div className="d-flex gap-3">
+          <Link className="nav-link px-0" to="/">Home</Link>
+          <Link className="nav-link px-0" to="/about">About</Link>
+          <Link className="nav-link px-0" to="/skills">Skills</Link>
+          <Link className="nav-link px-0" to="/grades">Grades</Link>
+          <Link className="nav-link px-0" to="/journey">Journey</Link>
+          <Link className="nav-link px-0" to="/register">Register</Link>
+          <Link className="nav-link px-0" to="/cards">Cards</Link>
+        </div>
       </div>
-    </div>
-  </nav>
-  <br></br>
-    </div>
-  )
+    </nav>
+  );
 }
 
-export default Header
+export default Header;

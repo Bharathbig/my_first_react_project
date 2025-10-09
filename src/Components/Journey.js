@@ -4,7 +4,7 @@ function Journey() {
   return (
     <div>
       
-  <section id="journey" class="section-pad bg-dark">
+  <section id="journey" class="section-pad bg-light text-center">
     <div class="container">
       <h2 class="h1 fw-bold mb-3">My Journey</h2>
       <div class="divider mb-4"></div>
